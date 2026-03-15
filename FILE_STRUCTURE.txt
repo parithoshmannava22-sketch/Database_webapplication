@@ -1,0 +1,38 @@
+project-root/
+├── admin/
+│   ├── dashboard.php
+│   ├── login.php
+│   ├── logout.php
+│   ├── create_employee.php
+│   ├── assign_sector.php
+│   ├── complaints.php
+│   ├── reports.php
+│   └── includes/
+│       ├── header.php
+│       ├── footer.php
+│       └── sidebar.php
+├── employee/
+│   ├── dashboard.php
+│   ├── login.php
+│   ├── logout.php
+│   ├── complaints.php
+│   └── includes/
+│       ├── header.php
+│       ├── footer.php
+│       └── sidebar.php
+├── css/
+│   ├── style.css
+│   └── material.css
+├── js/
+│   ├── main.js
+│   └── material.js
+├── images/
+├── uploads/
+├── includes/
+│   ├── config.php
+│   ├── database.php
+│   └── functions.php
+├── index.php
+├── complaint_status.php
+├── .htaccess
+└── database_schema.sql
